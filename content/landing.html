@@ -1,0 +1,255 @@
+<div style="font-family: var(--font-manrope), system-ui, sans-serif; color: #2D2D2D; background: #FFFFFF; width: 100%; min-height: 100vh">
+
+  <!-- Barre d'annonce -->
+  <a class="promo" href="https://www.certifa.art/register" style="display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; padding: 11px 20px; background: #FAFAFA; border-bottom: 1px solid #E5E5E5; color: #737373; text-decoration: none; font-size: 14px; text-align: center">
+    <span style="background: #FFFFFF; color: #0A0A0A; border: 1px solid #E5E5E5; font-weight: 600; font-size: 12px; padding: 2px 9px; border-radius: 999px">Nouveau</span>
+    <span>Votre page artiste est offerte dès votre première œuvre certifiée</span>
+    <span style="font-weight: 600; color: #0A0A0A">Découvrir →</span>
+  </a>
+
+  <!-- Navigation -->
+  <header style="position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #E5E5E5">
+    <nav style="max-width: 1200px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+      <a href="https://www.certifa.art/" style="display: flex; align-items: center"><img src="/images/logo-certifa-noir.png" alt="Certifa" style="height: 26px; width: auto; display: block"></a>
+      <div class="desktop-only" style="display: flex; align-items: center; gap: 30px; font-size: 15px">
+        <a class="navlink" href="#etapes">Comment ça marche</a>
+        <a class="navlink" href="https://www.certifa.art/verify">Vérifier</a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px">
+        <a class="btn-primary" href="https://www.certifa.art/register" style="background: #141414; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; padding: 11px 14px; border-radius: 8px">Créer</a>
+        <button type="button" id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 1px solid #E5E5E5; border-radius: 8px; background: #FFFFFF; cursor: pointer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="menu-icon" d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" hidden style="border-top: 1px solid #E5E5E5; background: #FFFFFF; padding: 8px 20px 20px; display: flex; flex-direction: column">
+        <a href="#etapes" style="padding: 14px 0; border-bottom: 1px solid #E5E5E5; color: #141414; text-decoration: none; font-size: 17px; font-weight: 600">Comment ça marche</a>
+        <a href="https://www.certifa.art/verify" style="padding: 14px 0; border-bottom: 1px solid #E5E5E5; color: #141414; text-decoration: none; font-size: 17px; font-weight: 600">Vérifier un certificat</a>
+        <a href="https://app.certifa.art/" style="padding: 14px 0; color: #737373; text-decoration: none; font-size: 16px">Connexion</a>
+      </div>
+    
+  </header>
+
+  <!-- Hero -->
+  <section style="position: relative; overflow: hidden; padding: 48px 20px 0">
+    <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: .55" preserveAspectRatio="none"><defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="transparent"></circle></pattern></defs><rect width="100%" height="100%" fill="url(#dots)"></rect></svg>
+    <div style="position: relative; max-width: 860px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 26px">
+      <h1 style="margin: 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: clamp(40px, 6.4vw, 76px); line-height: 1.05; letter-spacing: -1.6px; color: #0A0A0A">Certifiez l'authenticité de chacune de vos œuvres</h1>
+      <p style="margin: 0; max-width: 620px; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.6; color: #737373">Un certificat numérique vérifiable par QR code pour chaque œuvre. Identité de l'artiste vérifiée, vérification à vie en un scan.</p>
+      <div class="ctas" style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
+        <a class="btn-primary" href="https://www.certifa.art/register" style="background: #141414; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 15px 26px; border-radius: 8px">Créer un certificat</a>
+        <a class="btn-ghost" href="https://www.certifa.art/verify" style="background: #FFFFFF; color: #2D2D2D; text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 25px; border-radius: 8px; border: 1px solid #E5E5E5">Vérifier une œuvre</a>
+      </div>
+      <span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #737373"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>Vérification publique, sans créer de compte</span>
+    </div>
+
+    <!-- Mockup produit -->
+    <div style="position: relative; max-width: 1040px; margin: 36px auto 0; padding-bottom: 48px; display: flex; justify-content: center; align-items: center; gap: 48px; flex-wrap: wrap">
+      <!-- Certificat réel + iPhone -->
+      <div style="position: relative; width: 100%; max-width: 350px; padding-bottom: 28px">
+        <img src="/images/certificat-exemple.jpg" alt="Exemple de certificat d'authenticité Certifa n° CTA-2026-4VMMV-WJAZZ, œuvre « Sang et richesse » de Tchif" style="width: 230px; height: auto; display: block; border-radius: 14px; box-shadow: 0 24px 60px rgba(13,13,18,.14)">
+        <!-- iPhone : page de vérification réelle -->
+        <div style="position: absolute; right: 0; bottom: 0; width: 150px; height: 306px; box-sizing: border-box; padding: 3px; border-radius: 32px; background: #8E8D89; box-shadow: 0 20px 44px rgba(13,13,18,.25)">
+          <div aria-hidden="true" style="position: absolute; left: -2px; top: 60px; width: 2px; height: 14px; border-radius: 2px 0 0 2px; background: #7C7B77"></div>
+          <div aria-hidden="true" style="position: absolute; left: -2px; top: 84px; width: 2px; height: 26px; border-radius: 2px 0 0 2px; background: #7C7B77"></div>
+          <div aria-hidden="true" style="position: absolute; left: -2px; top: 116px; width: 2px; height: 26px; border-radius: 2px 0 0 2px; background: #7C7B77"></div>
+          <div aria-hidden="true" style="position: absolute; right: -2px; top: 94px; width: 2px; height: 42px; border-radius: 0 2px 2px 0; background: #7C7B77"></div>
+          <div style="width: 100%; height: 100%; box-sizing: border-box; padding: 6px; border-radius: 29px; background: #0B0B0C">
+            <div style="position: relative; width: 100%; height: 100%; border-radius: 24px; overflow: hidden; background: #FFFFFF">
+              <img src="/images/verification-iphone.jpg" alt="Page de vérification certifa.art affichant « Certificat authentique »" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block">
+              <div aria-hidden="true" style="position: absolute; top: 5px; left: 50%; transform: translateX(-50%); width: 44px; height: 13px; border-radius: 999px; background: #0B0B0C"></div>
+              <div aria-hidden="true" style="position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%); width: 50px; height: 3px; border-radius: 999px; background: #0A0A0A"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Étapes -->
+  <section id="etapes" style="padding: 80px 20px; background-color: #FFFFFF; border-top: 1px solid #E5E5E5">
+    <div style="max-width: 1200px; margin: 0 auto">
+      <div style="text-align: center; max-width: 720px; margin: 0 auto 32px">
+          <h2 style="margin: 14px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px); line-height: 1.1; letter-spacing: -1px; color: #0A0A0A">Votre premier certificat en trois étapes</h2>
+          <p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: #737373">Pas de dossier papier ni de rendez-vous&nbsp;: tout se fait en ligne, depuis votre téléphone ou votre ordinateur.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px">
+        <div style="position: relative; background: #FFFFFF; border: 1px solid #E5E5E5; border-radius: 18px; padding: 22px 8px 24px; display: flex; flex-direction: column; gap: 0">
+          <div style="padding: 0 14px; display: flex; flex-direction: column; gap: 10px">
+            <div style="display: flex; align-items: center; gap: 12px">
+              <span style="width: 36px; height: 36px; border-radius: 999px; background: #141414; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: 17px; flex: none">1</span>
+              <span style="font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #737373">Étape</span>
+            </div>
+            <h3 style="margin: 4px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-size: 24px; font-weight: 600; letter-spacing: -0.4px; color: #0A0A0A">Vérifiez votre identité</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #737373">Montrez une pièce d'identité, une seule fois, pour certifier toutes vos œuvres.</p>
+          </div>
+        </div>
+        <div style="position: relative; background: #FFFFFF; border: 1px solid #E5E5E5; border-radius: 18px; padding: 22px 8px 24px; display: flex; flex-direction: column; gap: 0">
+          <div style="padding: 0 14px; display: flex; flex-direction: column; gap: 10px">
+            <div style="display: flex; align-items: center; gap: 12px">
+              <span style="width: 36px; height: 36px; border-radius: 999px; background: #141414; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: 17px; flex: none">2</span>
+              <span style="font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #737373">Étape</span>
+            </div>
+            <h3 style="margin: 4px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-size: 24px; font-weight: 600; letter-spacing: -0.4px; color: #0A0A0A">Décrivez votre œuvre</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #737373">Ajoutez une photo et quelques détails&nbsp;: votre certificat numéroté est prêt.</p>
+          </div>
+        </div>
+        <div style="position: relative; background: #FFFFFF; border: 1px solid #E5E5E5; border-radius: 18px; padding: 22px 8px 24px; display: flex; flex-direction: column; gap: 0">
+          <div style="padding: 0 14px; display: flex; flex-direction: column; gap: 10px">
+            <div style="display: flex; align-items: center; gap: 12px">
+              <span style="width: 36px; height: 36px; border-radius: 999px; background: #141414; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: 17px; flex: none">3</span>
+              <span style="font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #737373">Étape</span>
+            </div>
+            <h3 style="margin: 4px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-size: 24px; font-weight: 600; letter-spacing: -0.4px; color: #0A0A0A">Générez votre certificat</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #737373">Recevez votre certificat PDF avec son QR code, prêt à imprimer et à partager.</p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Pour qui -->
+  <section id="pour-qui" style="padding: 80px 20px">
+    <div style="max-width: 1200px; margin: 0 auto">
+      <div style="text-align: center; max-width: 720px; margin: 0 auto 32px">
+        <h2 style="margin: 14px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px); line-height: 1.1; letter-spacing: -1px; color: #0A0A0A">La confiance, des deux côtés de la vente</h2>
+        <p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: #737373">Le même certificat protège l'artiste qui crée et rassure celui qui achète.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+
+        <!-- Artistes -->
+        <div style="background: #FAFAFA; border: 1px solid #E5E5E5; border-radius: 16px; padding: 12px; display: flex; flex-direction: column">
+          <div style="position: relative; border-radius: 14px; overflow: hidden; height: 180px">
+            <img src="/images/oeuvre-tchif.jpg" alt="Sculpture de Tchif&nbsp;: silhouettes découpées alignées le long d'un fil rouge" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block">
+          </div>
+          <div style="padding: 24px 12px 16px; display: flex; flex-direction: column; gap: 18px; flex: 1">
+            <div>
+              <div style="font-size: 13px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #737373">Artistes</div>
+              <h3 style="margin: 10px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: 30px; line-height: 1.15; letter-spacing: -0.5px; color: #0A0A0A">Protégez votre travail et sa valeur</h3>
+            </div>
+            <div style="display: flex; gap: 14px; align-items: flex-start">
+              <span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E5E5E5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span>
+              <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Prouvez votre paternité</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Chaque certificat est signé par un artiste à l'identité vérifiée.</div></div>
+            </div>
+            <div style="display: flex; gap: 14px; align-items: flex-start">
+              <span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E5E5E5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11l3-3 3 2 4-4"></path><path d="M3 21h18M5 21V14M19 21V10"></path></svg></span>
+              <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Vendez en confiance</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Vos acheteurs vérifient eux-mêmes, en un scan.</div></div>
+            </div>
+            <div style="display: flex; gap: 14px; align-items: flex-start">
+              <span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E5E5E5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></span>
+              <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Gagnez en visibilité</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Votre page artiste est offerte dès une œuvre certifiée.</div></div>
+            </div>
+            <a href="https://www.certifa.art/register" style="margin-top: auto; align-self: flex-start; background: #141414; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 8px">Certifier une œuvre</a>
+          </div>
+        </div>
+
+        <!-- Collectionneurs -->
+        <div style="background: #FAFAFA; border: 1px solid #E5E5E5; border-radius: 16px; padding: 12px; display: flex; flex-direction: column">
+          <div style="position: relative; border-radius: 14px; overflow: hidden; height: 180px">
+            <img src="/images/acheteur-signature.jpg" alt="Un acheteur signe un document de vente au stylo" style="width: 100%; height: 100%; object-fit: cover; object-position: 60% 55%; display: block">
+          </div>
+          <div style="padding: 24px 12px 16px; display: flex; flex-direction: column; gap: 18px; flex: 1">
+            <div>
+              <div style="font-size: 13px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #737373">Collectionneurs et acheteurs</div>
+              <h3 style="margin: 10px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: 30px; line-height: 1.15; letter-spacing: -0.5px; color: #0A0A0A">Achetez en sachant ce que vous achetez</h3>
+            </div>
+            <div style="display: flex; gap: 14px; align-items: flex-start">
+              <span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3M7 12h10"></path></svg></span>
+              <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Vérifiez sans compte</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Scannez le QR code ou saisissez le numéro du certificat.</div></div>
+            </div>
+            <div style="display: flex; gap: 14px; align-items: flex-start">
+              <span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><circle cx="9" cy="11" r="2"></circle><path d="M14 10h4M14 13h3"></path></svg></span>
+              <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Connaissez l'auteur</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">L'identité de l'artiste a été contrôlée avant l'émission.</div></div>
+            </div>
+            <div style="display: flex; gap: 14px; align-items: flex-start">
+              <span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2"></path><circle cx="12" cy="12" r="9"></circle></svg></span>
+              <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Gardez une preuve à vie</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Le certificat reste vérifiable, même à la revente.</div></div>
+            </div>
+            <a class="btn-ghost" href="https://www.certifa.art/verify" style="margin-top: auto; align-self: flex-start; background: #FFFFFF; color: #141414; text-decoration: none; font-weight: 700; padding: 13px 21px; border-radius: 8px; border: 1px solid #E5E5E5">Vérifier une œuvre</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Confiance -->
+  <section id="confiance" style="background: #FFFFFF; border-top: 1px solid #E5E5E5; padding: 80px 20px">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; gap: 32px; align-items: center; flex-wrap: wrap">
+      <div style="flex: 1 1 360px">
+        <h2 style="margin: 14px 0 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px); line-height: 1.1; letter-spacing: -1px; color: #0A0A0A">Un engagement constant pour la confiance</h2>
+        <p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: #737373">Chaque certificat repose sur une identité vérifiée et une vérification ouverte à tous.</p>
+      </div>
+      <div style="flex: 1 1 420px; max-width: 520px; background: #FFFFFF; border-radius: 20px; border: 1px solid #E5E5E5; box-shadow: 0 20px 50px rgba(0,0,0,0); padding: 8px 22px 24px">
+        <div style="display: flex; flex-direction: column">
+          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid #E5E5E5;">
+            <span style="width: 28px; height: 28px; border-radius: 999px; background: #F4F4F5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+            <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Certificat PDF imprimable + QR code à vie</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Le certificat se vérifie aujourd'hui comme dans vingt ans.</div></div>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid #E5E5E5;">
+            <span style="width: 28px; height: 28px; border-radius: 999px; background: #F4F4F5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+            <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Numéro unique CTA-AAAA-XXXXX-XXXXX</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Chaque certificat est identifié de façon unique.</div></div>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid #E5E5E5;">
+            <span style="width: 28px; height: 28px; border-radius: 999px; background: #F4F4F5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+            <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Identité de l'artiste contrôlée</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Identité vérifiée avant chaque certificat, données protégées selon le droit béninois.</div></div>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid #E5E5E5;">
+            <span style="width: 28px; height: 28px; border-radius: 999px; background: #F4F4F5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+            <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">Vérification publique</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">N'importe qui peut contrôler un certificat, sans créer de compte.</div></div>
+          </div>
+          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; ">
+            <span style="width: 28px; height: 28px; border-radius: 999px; background: #F4F4F5; display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+            <div><div style="font-size: 16px; font-weight: 700; color: #0A0A0A">10 000 FCFA par certificat</div><div style="font-size: 14px; line-height: 1.55; color: #737373; margin-top: 2px">Sans abonnement, payable par Mobile Money ou carte.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  
+
+  <!-- CTA final -->
+  <section style="padding: 24px 20px 80px">
+    <div style="max-width: 1200px; margin: 0 auto; background: #FAFAFA; border: 1px solid #E5E5E5; border-radius: 16px; padding: 28px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px">
+      <h2 style="margin: 0; font-family: var(--font-fraunces), Georgia, serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px); line-height: 1.1; letter-spacing: -1px; color: #141414; max-width: 760px">Prêt à certifier votre première œuvre&nbsp;?</h2>
+      <p style="margin: 0; font-size: 15px; color: #737373; max-width: 560px; line-height: 1.5">Vérifiez votre identité, décrivez votre œuvre, et repartez avec un certificat vérifiable à vie.</p>
+      <div class="ctas" style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 4px">
+        <a href="https://www.certifa.art/register" style="background: #141414; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 18px; border-radius: 8px">Créer un certificat</a>
+        <a href="https://www.certifa.art/verify" style="background: transparent; color: #141414; text-decoration: none; font-weight: 600; font-size: 15px; padding: 11px 17px; border-radius: 8px; border: 1px solid #E5E5E5; background: #FFFFFF">Vérifier une œuvre</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="foot" style="background: #FFFFFF; border-top: 1px solid #E5E5E5; color: #737373; padding: 48px 20px 28px">
+    <div class="ft-wrap" style="max-width: 1200px; margin: 0 auto">
+      <div class="ft-brand"><img src="/images/logo-certifa-noir.png" alt="Certifa" style="height: 28px; width: auto; display: block">
+      <p style="margin: 14px 0 0; font-size: 14px; line-height: 1.6; color: #737373; max-width: 30em">Certificats d'authenticité numériques, vérifiables par QR code, pour les œuvres d'art.</p></div>
+      <nav class="ft-nav" aria-label="Pied de page" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 20px; margin-top: 28px; padding-top: 24px; border-top: 1px solid #E5E5E5">
+        <div>
+          <div style="color: #0A0A0A; font-weight: 700; font-size: 14px; margin-bottom: 6px">Découvrir</div>
+          <a href="#etapes" style="display: block; padding: 5px 0; color: #0A0A0A; text-decoration: none; font-size: 14px">Comment ça marche</a>
+          <a href="#pour-qui" style="display: block; padding: 5px 0; color: #0A0A0A; text-decoration: none; font-size: 14px">Pour qui</a>
+          <a href="#confiance" style="display: block; padding: 5px 0; color: #0A0A0A; text-decoration: none; font-size: 14px">Confiance</a>
+        </div>
+        <div>
+          <div style="color: #0A0A0A; font-weight: 700; font-size: 14px; margin-bottom: 6px">Votre compte</div>
+          <a href="https://app.certifa.art/" style="display: block; padding: 5px 0; color: #0A0A0A; text-decoration: none; font-size: 14px">Connexion</a>
+          <a href="https://www.certifa.art/verify" style="display: block; padding: 5px 0; color: #0A0A0A; text-decoration: none; font-size: 14px">Vérifier un certificat</a>
+          <a href="#" style="display: block; padding: 5px 0; color: #0A0A0A; text-decoration: none; font-size: 14px">Contacter l'administrateur</a>
+        </div>
+      </nav>
+      <div class="ft-bottom" style="margin-top: 24px; padding-top: 20px; border-top: 1px solid #E5E5E5; display: flex; flex-direction: column; gap: 12px; font-size: 13px">
+        <div style="display: flex; gap: 8px 18px; flex-wrap: wrap">
+          <a href="#">Mentions légales</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">Conditions d'utilisation</a>
+        </div>
+        <span style="color: #737373">© 2026 Certifa. Tous droits réservés.</span>
+      </div>
+    </div>
+  </footer>
+</div>
